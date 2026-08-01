@@ -1,2 +1,9 @@
 {
+  "tailwindCSS.experimental.configFile": {
+    "03tailwindprops/src/index.css": "03tailwindprops/**",
+    "04bgChanger/src/index.css": "04bgChanger/**",
+    "05passwordgenerator/src/index.css": "05passwordgenerator/**",
+    "06currencyConverter/src/index.css": "06currencyConverter/**",
+    "07reactRouter/src/index.css": "07reactRouter/**",
+  }
 }
