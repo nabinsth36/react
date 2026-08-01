@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./06currencyconverter_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06currencyconverter</title>
+  <style type="text/css" data-vite-dev-id="/home/nabin/Documents/react/06currencyConverter/src/index.css">/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+      "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+      "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --color-amber-50: oklch(98.7% 0.022 95.277);
+    --color-blue-600: oklch(54.6% 0.245 262.881);
+    --color-gray-100: oklch(96.7% 0.003 264.542);
+    --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-zinc-400: oklch(70.5% 0.015 286.067);
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-md: 28rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --radius-4xl: 2rem;
+    --blur-sm: 8px;
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .absolute {
+    position: absolute;
+  }
+  .relative {
+    position: relative;
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mb-1 {
+    margin-bottom: var(--spacing);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .flex {
+    display: flex;
+  }
+  .inline-block {
+    display: inline-block;
+  }
+  .h-0\.5 {
+    height: calc(var(--spacing) * 0.5);
+  }
+  .h-screen {
+    height: 100vh;
+  }
+  .w-1\/2 {
+    width: calc(1 / 2 * 100%);
+  }
+  .w-50 {
+    width: calc(var(--spacing) * 50);
+  }
+  .w-52 {
+    width: calc(var(--spacing) * 52);
+  }
+  .w-150 {
+    width: calc(var(--spacing) * 150);
+  }
+  .w-152 {
+    width: calc(var(--spacing) * 152);
+  }
+  .w-200 {
+    width: calc(var(--spacing) * 200);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .-translate-y-1\/2 {
+    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
+  }
+  .rounded {
+    border-radius: 0.25rem;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-4xl {
+    border-radius: var(--radius-4xl);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-md {
+    border-radius: var(--radius-md);
+  }
+  .rounded-sm {
+    border-radius: var(--radius-sm);
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-4 {
+    border-style: var(--tw-border-style);
+    border-width: 4px;
+  }
+  .border-amber-50 {
+    border-color: var(--color-amber-50);
+  }
+  .border-gray-300 {
+    border-color: var(--color-gray-300);
+  }
+  .border-white {
+    border-color: var(--color-white);
+  }
+  .border-y-zinc-400 {
+    border-block-color: var(--color-zinc-400);
+  }
+  .bg-blue-600 {
+    background-color: var(--color-blue-600);
+  }
+  .bg-gray-100 {
+    background-color: var(--color-gray-100);
+  }
+  .bg-transparent {
+    background-color: transparent;
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/30 {
+    background-color: color-mix(in srgb, #fff 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 30%, transparent);
+    }
+  }
+  .bg-cover {
+    background-size: cover;
+  }
+  .bg-no-repeat {
+    background-repeat: no-repeat;
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .px-1 {
+    padding-inline: var(--spacing);
+  }
+  .px-2 {
+    padding-inline: calc(var(--spacing) * 2);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .py-0\.5 {
+    padding-block: calc(var(--spacing) * 0.5);
+  }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .text-right {
+    text-align: right;
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-black\/40 {
+    color: color-mix(in srgb, #000 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-black) 40%, transparent);
+    }
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .filter {
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .backdrop-blur-sm {
+    --tw-backdrop-blur: blur(var(--blur-sm));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .outline-none {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-border-style: solid;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+    }
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><div class="w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat" style="background-image: url(&quot;https://images.pexels.com/photos/32459956/pexels-photo-32459956.jpeg&quot;);"><div class="w-full flex"><div class="w-150 max-w-md mx-auto border border-gray-60 rounded-lg"><img alt="" src="./06currencyconverter_files/pexels-photo-17473023.jpg"></div><div class="w-152 max-w-md mx-auto border border-gray-60 rounded-lg p-5 backdrop-blur-sm bg-white/30"><form><div class="w-full mb-1"><div class="bg-white p-3 rounded-lg text-sm flex "><div class="w-1/2"><label class="text-black/40 mb-2 inline-block">From</label><input class="outline-none w-full bg-transparent py-1.5" placeholder="Amount" type="number" value="1"></div><div class="w-1/2 flex flex-wrap justify-end text-right"><p class="text-black/40 mb-2 w-full">Currency Type</p><select class="rounded-lg px-1 py-1 bg-gray-100 cursor-pointer outline-none"><option value="1inch">1inch</option><option value="aave">aave</option><option value="ada">ada</option><option value="aed">aed</option><option value="afn">afn</option><option value="agix">agix</option><option value="akt">akt</option><option value="algo">algo</option><option value="all">all</option><option value="amd">amd</option><option value="amp">amp</option><option value="ang">ang</option><option value="aoa">aoa</option><option value="ape">ape</option><option value="apt">apt</option><option value="ar">ar</option><option value="arb">arb</option><option value="ars">ars</option><option value="atom">atom</option><option value="ats">ats</option><option value="aud">aud</option><option value="avax">avax</option><option value="awg">awg</option><option value="axs">axs</option><option value="azm">azm</option><option value="azn">azn</option><option value="bake">bake</option><option value="bam">bam</option><option value="bat">bat</option><option value="bbd">bbd</option><option value="bch">bch</option><option value="bdt">bdt</option><option value="bef">bef</option><option value="bgn">bgn</option><option value="bhd">bhd</option><option value="bif">bif</option><option value="bmd">bmd</option><option value="bnb">bnb</option><option value="bnd">bnd</option><option value="bob">bob</option><option value="brl">brl</option><option value="bsd">bsd</option><option value="bsv">bsv</option><option value="bsw">bsw</option><option value="btc">btc</option><option value="btg">btg</option><option value="btn">btn</option><option value="btt">btt</option><option value="busd">busd</option><option value="bwp">bwp</option><option value="byn">byn</option><option value="byr">byr</option><option value="bzd">bzd</option><option value="cad">cad</option><option value="cake">cake</option><option value="cdf">cdf</option><option value="celo">celo</option><option value="cfx">cfx</option><option value="chf">chf</option><option value="chz">chz</option><option value="clp">clp</option><option value="cnh">cnh</option><option value="cny">cny</option><option value="comp">comp</option><option value="cop">cop</option><option value="crc">crc</option><option value="cro">cro</option><option value="crv">crv</option><option value="cspr">cspr</option><option value="cuc">cuc</option><option value="cup">cup</option><option value="cve">cve</option><option value="cvx">cvx</option><option value="cyp">cyp</option><option value="czk">czk</option><option value="dai">dai</option><option value="dash">dash</option><option value="dcr">dcr</option><option value="dem">dem</option><option value="dfi">dfi</option><option value="djf">djf</option><option value="dkk">dkk</option><option value="doge">doge</option><option value="dop">dop</option><option value="dot">dot</option><option value="dydx">dydx</option><option value="dzd">dzd</option><option value="eek">eek</option><option value="egld">egld</option><option value="egp">egp</option><option value="enj">enj</option><option value="eos">eos</option><option value="ern">ern</option><option value="esp">esp</option><option value="etb">etb</option><option value="etc">etc</option><option value="eth">eth</option><option value="eur">eur</option><option value="eurc">eurc</option><option value="fei">fei</option><option value="fil">fil</option><option value="fim">fim</option><option value="fjd">fjd</option><option value="fkp">fkp</option><option value="flow">flow</option><option value="flr">flr</option><option value="frax">frax</option><option value="frf">frf</option><option value="ftt">ftt</option><option value="gala">gala</option><option value="gbp">gbp</option><option value="gel">gel</option><option value="ggp">ggp</option><option value="ghc">ghc</option><option value="ghs">ghs</option><option value="gip">gip</option><option value="gmd">gmd</option><option value="gmx">gmx</option><option value="gnf">gnf</option><option value="gno">gno</option><option value="grd">grd</option><option value="grt">grt</option><option value="gt">gt</option><option value="gtq">gtq</option><option value="gusd">gusd</option><option value="gyd">gyd</option><option value="hbar">hbar</option><option value="hkd">hkd</option><option value="hnl">hnl</option><option value="hnt">hnt</option><option value="hot">hot</option><option value="hrk">hrk</option><option value="ht">ht</option><option value="htg">htg</option><option value="huf">huf</option><option value="icp">icp</option><option value="idr">idr</option><option value="iep">iep</option><option value="ils">ils</option><option value="imp">imp</option><option value="imx">imx</option><option value="inj">inj</option><option value="inr">inr</option><option value="iqd">iqd</option><option value="irr">irr</option><option value="isk">isk</option><option value="itl">itl</option><option value="jep">jep</option><option value="jmd">jmd</option><option value="jod">jod</option><option value="jpy">jpy</option><option value="kas">kas</option><option value="kava">kava</option><option value="kcs">kcs</option><option value="kda">kda</option><option value="kes">kes</option><option value="kgs">kgs</option><option value="khr">khr</option><option value="klay">klay</option><option value="kmf">kmf</option><option value="knc">knc</option><option value="krw">krw</option><option value="ksm">ksm</option><option value="kwd">kwd</option><option value="kyd">kyd</option><option value="kzt">kzt</option><option value="lak">lak</option><option value="lbp">lbp</option><option value="ldo">ldo</option><option value="leo">leo</option><option value="link">link</option><option value="lkr">lkr</option><option value="lrc">lrc</option><option value="lrd">lrd</option><option value="lsl">lsl</option><option value="ltc">ltc</option><option value="ltl">ltl</option><option value="luf">luf</option><option value="luna">luna</option><option value="lunc">lunc</option><option value="lvl">lvl</option><option value="lyd">lyd</option><option value="mad">mad</option><option value="mana">mana</option><option value="mbx">mbx</option><option value="mdl">mdl</option><option value="mga">mga</option><option value="mgf">mgf</option><option value="mina">mina</option><option value="mkd">mkd</option><option value="mkr">mkr</option><option value="mmk">mmk</option><option value="mnt">mnt</option><option value="mop">mop</option><option value="mro">mro</option><option value="mru">mru</option><option value="mtl">mtl</option><option value="mur">mur</option><option value="mvr">mvr</option><option value="mwk">mwk</option><option value="mxn">mxn</option><option value="mxv">mxv</option><option value="myr">myr</option><option value="mzm">mzm</option><option value="mzn">mzn</option><option value="nad">nad</option><option value="near">near</option><option value="neo">neo</option><option value="nexo">nexo</option><option value="nft">nft</option><option value="ngn">ngn</option><option value="nio">nio</option><option value="nlg">nlg</option><option value="nok">nok</option><option value="npr">npr</option><option value="nzd">nzd</option><option value="okb">okb</option><option value="omr">omr</option><option value="one">one</option><option value="op">op</option><option value="ordi">ordi</option><option value="pab">pab</option><option value="paxg">paxg</option><option value="pen">pen</option><option value="pepe">pepe</option><option value="pgk">pgk</option><option value="php">php</option><option value="pi">pi</option><option value="pkr">pkr</option><option value="pln">pln</option><option value="pol">pol</option><option value="pte">pte</option><option value="pyg">pyg</option><option value="qar">qar</option><option value="qnt">qnt</option><option value="qtum">qtum</option><option value="rol">rol</option><option value="ron">ron</option><option value="rpl">rpl</option><option value="rsd">rsd</option><option value="rub">rub</option><option value="rune">rune</option><option value="rvn">rvn</option><option value="rwf">rwf</option><option value="sand">sand</option><option value="sar">sar</option><option value="sbd">sbd</option><option value="scr">scr</option><option value="sdd">sdd</option><option value="sdg">sdg</option><option value="sek">sek</option><option value="sgd">sgd</option><option value="shib">shib</option><option value="shp">shp</option><option value="sit">sit</option><option value="skk">skk</option><option value="sle">sle</option><option value="sll">sll</option><option value="snx">snx</option><option value="sol">sol</option><option value="sos">sos</option><option value="spl">spl</option><option value="srd">srd</option><option value="srg">srg</option><option value="ssp">ssp</option><option value="std">std</option><option value="stn">stn</option><option value="stx">stx</option><option value="sui">sui</option><option value="svc">svc</option><option value="szl">szl</option><option value="thb">thb</option><option value="theta">theta</option><option value="tjs">tjs</option><option value="tmm">tmm</option><option value="tmt">tmt</option><option value="tnd">tnd</option><option value="top">top</option><option value="trl">trl</option><option value="trx">trx</option><option value="try">try</option><option value="ttd">ttd</option><option value="tusd">tusd</option><option value="tvd">tvd</option><option value="twd">twd</option><option value="twt">twt</option><option value="tzs">tzs</option><option value="uah">uah</option><option value="ugx">ugx</option><option value="uni">uni</option><option value="usd">usd</option><option value="usdc">usdc</option><option value="usdd">usdd</option><option value="usdp">usdp</option><option value="usdt">usdt</option><option value="uyu">uyu</option><option value="uzs">uzs</option><option value="val">val</option><option value="veb">veb</option><option value="ved">ved</option><option value="vef">vef</option><option value="ves">ves</option><option value="vet">vet</option><option value="vnd">vnd</option><option value="vuv">vuv</option><option value="waves">waves</option><option value="wemix">wemix</option><option value="woo">woo</option><option value="wst">wst</option><option value="xaf">xaf</option><option value="xag">xag</option><option value="xau">xau</option><option value="xaut">xaut</option><option value="xbt">xbt</option><option value="xcd">xcd</option><option value="xcg">xcg</option><option value="xch">xch</option><option value="xdc">xdc</option><option value="xdr">xdr</option><option value="xec">xec</option><option value="xem">xem</option><option value="xlm">xlm</option><option value="xmr">xmr</option><option value="xof">xof</option><option value="xpd">xpd</option><option value="xpf">xpf</option><option value="xpt">xpt</option><option value="xrp">xrp</option><option value="xtz">xtz</option><option value="yer">yer</option><option value="zar">zar</option><option value="zec">zec</option><option value="zil">zil</option><option value="zmk">zmk</option><option value="zmw">zmw</option><option value="zwd">zwd</option><option value="zwg">zwg</option><option value="zwl">zwl</option></select></div></div></div><div class="relative w-full h-0.5"><button type="button" class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 border-2 border-white rounded-md bg-blue-600 text-white px-2 py-0.5">swap</button></div><div class="w-full mt-1 mb-4"><div class="bg-white p-3 rounded-lg text-sm flex "><div class="w-1/2"><label class="text-black/40 mb-2 inline-block">To</label><input class="outline-none w-full bg-transparent py-1.5" placeholder="Amount" disabled="" type="number" value="0.26217537"></div><div class="w-1/2 flex flex-wrap justify-end text-right"><p class="text-black/40 mb-2 w-full">Currency Type</p><select class="rounded-lg px-1 py-1 bg-gray-100 cursor-pointer outline-none"><option value="1inch">1inch</option><option value="aave">aave</option><option value="ada">ada</option><option value="aed">aed</option><option value="afn">afn</option><option value="agix">agix</option><option value="akt">akt</option><option value="algo">algo</option><option value="all">all</option><option value="amd">amd</option><option value="amp">amp</option><option value="ang">ang</option><option value="aoa">aoa</option><option value="ape">ape</option><option value="apt">apt</option><option value="ar">ar</option><option value="arb">arb</option><option value="ars">ars</option><option value="atom">atom</option><option value="ats">ats</option><option value="aud">aud</option><option value="avax">avax</option><option value="awg">awg</option><option value="axs">axs</option><option value="azm">azm</option><option value="azn">azn</option><option value="bake">bake</option><option value="bam">bam</option><option value="bat">bat</option><option value="bbd">bbd</option><option value="bch">bch</option><option value="bdt">bdt</option><option value="bef">bef</option><option value="bgn">bgn</option><option value="bhd">bhd</option><option value="bif">bif</option><option value="bmd">bmd</option><option value="bnb">bnb</option><option value="bnd">bnd</option><option value="bob">bob</option><option value="brl">brl</option><option value="bsd">bsd</option><option value="bsv">bsv</option><option value="bsw">bsw</option><option value="btc">btc</option><option value="btg">btg</option><option value="btn">btn</option><option value="btt">btt</option><option value="busd">busd</option><option value="bwp">bwp</option><option value="byn">byn</option><option value="byr">byr</option><option value="bzd">bzd</option><option value="cad">cad</option><option value="cake">cake</option><option value="cdf">cdf</option><option value="celo">celo</option><option value="cfx">cfx</option><option value="chf">chf</option><option value="chz">chz</option><option value="clp">clp</option><option value="cnh">cnh</option><option value="cny">cny</option><option value="comp">comp</option><option value="cop">cop</option><option value="crc">crc</option><option value="cro">cro</option><option value="crv">crv</option><option value="cspr">cspr</option><option value="cuc">cuc</option><option value="cup">cup</option><option value="cve">cve</option><option value="cvx">cvx</option><option value="cyp">cyp</option><option value="czk">czk</option><option value="dai">dai</option><option value="dash">dash</option><option value="dcr">dcr</option><option value="dem">dem</option><option value="dfi">dfi</option><option value="djf">djf</option><option value="dkk">dkk</option><option value="doge">doge</option><option value="dop">dop</option><option value="dot">dot</option><option value="dydx">dydx</option><option value="dzd">dzd</option><option value="eek">eek</option><option value="egld">egld</option><option value="egp">egp</option><option value="enj">enj</option><option value="eos">eos</option><option value="ern">ern</option><option value="esp">esp</option><option value="etb">etb</option><option value="etc">etc</option><option value="eth">eth</option><option value="eur">eur</option><option value="eurc">eurc</option><option value="fei">fei</option><option value="fil">fil</option><option value="fim">fim</option><option value="fjd">fjd</option><option value="fkp">fkp</option><option value="flow">flow</option><option value="flr">flr</option><option value="frax">frax</option><option value="frf">frf</option><option value="ftt">ftt</option><option value="gala">gala</option><option value="gbp">gbp</option><option value="gel">gel</option><option value="ggp">ggp</option><option value="ghc">ghc</option><option value="ghs">ghs</option><option value="gip">gip</option><option value="gmd">gmd</option><option value="gmx">gmx</option><option value="gnf">gnf</option><option value="gno">gno</option><option value="grd">grd</option><option value="grt">grt</option><option value="gt">gt</option><option value="gtq">gtq</option><option value="gusd">gusd</option><option value="gyd">gyd</option><option value="hbar">hbar</option><option value="hkd">hkd</option><option value="hnl">hnl</option><option value="hnt">hnt</option><option value="hot">hot</option><option value="hrk">hrk</option><option value="ht">ht</option><option value="htg">htg</option><option value="huf">huf</option><option value="icp">icp</option><option value="idr">idr</option><option value="iep">iep</option><option value="ils">ils</option><option value="imp">imp</option><option value="imx">imx</option><option value="inj">inj</option><option value="inr">inr</option><option value="iqd">iqd</option><option value="irr">irr</option><option value="isk">isk</option><option value="itl">itl</option><option value="jep">jep</option><option value="jmd">jmd</option><option value="jod">jod</option><option value="jpy">jpy</option><option value="kas">kas</option><option value="kava">kava</option><option value="kcs">kcs</option><option value="kda">kda</option><option value="kes">kes</option><option value="kgs">kgs</option><option value="khr">khr</option><option value="klay">klay</option><option value="kmf">kmf</option><option value="knc">knc</option><option value="krw">krw</option><option value="ksm">ksm</option><option value="kwd">kwd</option><option value="kyd">kyd</option><option value="kzt">kzt</option><option value="lak">lak</option><option value="lbp">lbp</option><option value="ldo">ldo</option><option value="leo">leo</option><option value="link">link</option><option value="lkr">lkr</option><option value="lrc">lrc</option><option value="lrd">lrd</option><option value="lsl">lsl</option><option value="ltc">ltc</option><option value="ltl">ltl</option><option value="luf">luf</option><option value="luna">luna</option><option value="lunc">lunc</option><option value="lvl">lvl</option><option value="lyd">lyd</option><option value="mad">mad</option><option value="mana">mana</option><option value="mbx">mbx</option><option value="mdl">mdl</option><option value="mga">mga</option><option value="mgf">mgf</option><option value="mina">mina</option><option value="mkd">mkd</option><option value="mkr">mkr</option><option value="mmk">mmk</option><option value="mnt">mnt</option><option value="mop">mop</option><option value="mro">mro</option><option value="mru">mru</option><option value="mtl">mtl</option><option value="mur">mur</option><option value="mvr">mvr</option><option value="mwk">mwk</option><option value="mxn">mxn</option><option value="mxv">mxv</option><option value="myr">myr</option><option value="mzm">mzm</option><option value="mzn">mzn</option><option value="nad">nad</option><option value="near">near</option><option value="neo">neo</option><option value="nexo">nexo</option><option value="nft">nft</option><option value="ngn">ngn</option><option value="nio">nio</option><option value="nlg">nlg</option><option value="nok">nok</option><option value="npr">npr</option><option value="nzd">nzd</option><option value="okb">okb</option><option value="omr">omr</option><option value="one">one</option><option value="op">op</option><option value="ordi">ordi</option><option value="pab">pab</option><option value="paxg">paxg</option><option value="pen">pen</option><option value="pepe">pepe</option><option value="pgk">pgk</option><option value="php">php</option><option value="pi">pi</option><option value="pkr">pkr</option><option value="pln">pln</option><option value="pol">pol</option><option value="pte">pte</option><option value="pyg">pyg</option><option value="qar">qar</option><option value="qnt">qnt</option><option value="qtum">qtum</option><option value="rol">rol</option><option value="ron">ron</option><option value="rpl">rpl</option><option value="rsd">rsd</option><option value="rub">rub</option><option value="rune">rune</option><option value="rvn">rvn</option><option value="rwf">rwf</option><option value="sand">sand</option><option value="sar">sar</option><option value="sbd">sbd</option><option value="scr">scr</option><option value="sdd">sdd</option><option value="sdg">sdg</option><option value="sek">sek</option><option value="sgd">sgd</option><option value="shib">shib</option><option value="shp">shp</option><option value="sit">sit</option><option value="skk">skk</option><option value="sle">sle</option><option value="sll">sll</option><option value="snx">snx</option><option value="sol">sol</option><option value="sos">sos</option><option value="spl">spl</option><option value="srd">srd</option><option value="srg">srg</option><option value="ssp">ssp</option><option value="std">std</option><option value="stn">stn</option><option value="stx">stx</option><option value="sui">sui</option><option value="svc">svc</option><option value="szl">szl</option><option value="thb">thb</option><option value="theta">theta</option><option value="tjs">tjs</option><option value="tmm">tmm</option><option value="tmt">tmt</option><option value="tnd">tnd</option><option value="top">top</option><option value="trl">trl</option><option value="trx">trx</option><option value="try">try</option><option value="ttd">ttd</option><option value="tusd">tusd</option><option value="tvd">tvd</option><option value="twd">twd</option><option value="twt">twt</option><option value="tzs">tzs</option><option value="uah">uah</option><option value="ugx">ugx</option><option value="uni">uni</option><option value="usd">usd</option><option value="usdc">usdc</option><option value="usdd">usdd</option><option value="usdp">usdp</option><option value="usdt">usdt</option><option value="uyu">uyu</option><option value="uzs">uzs</option><option value="val">val</option><option value="veb">veb</option><option value="ved">ved</option><option value="vef">vef</option><option value="ves">ves</option><option value="vet">vet</option><option value="vnd">vnd</option><option value="vuv">vuv</option><option value="waves">waves</option><option value="wemix">wemix</option><option value="woo">woo</option><option value="wst">wst</option><option value="xaf">xaf</option><option value="xag">xag</option><option value="xau">xau</option><option value="xaut">xaut</option><option value="xbt">xbt</option><option value="xcd">xcd</option><option value="xcg">xcg</option><option value="xch">xch</option><option value="xdc">xdc</option><option value="xdr">xdr</option><option value="xec">xec</option><option value="xem">xem</option><option value="xlm">xlm</option><option value="xmr">xmr</option><option value="xof">xof</option><option value="xpd">xpd</option><option value="xpf">xpf</option><option value="xpt">xpt</option><option value="xrp">xrp</option><option value="xtz">xtz</option><option value="yer">yer</option><option value="zar">zar</option><option value="zec">zec</option><option value="zil">zil</option><option value="zmk">zmk</option><option value="zmw">zmw</option><option value="zwd">zwd</option><option value="zwg">zwg</option><option value="zwl">zwl</option></select></div></div></div><button type="submit" class="w-full bg-blue-600 text-white px-4 py-3 rounded-lg">Convert USD to UNI</button></form></div></div></div></div>
+    <script type="module" src="./06currencyconverter_files/main.jsx"></script>
+  
+
+</body></html>
